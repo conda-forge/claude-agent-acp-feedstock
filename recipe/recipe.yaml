@@ -1,5 +1,5 @@
 context:
-  version: "0.115.1"
+  version: "0.116.0"
 
 package:
   name: claude-agent-acp
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://registry.npmjs.org/@agentclientprotocol/claude-agent-acp/-/claude-agent-acp-${{ version }}.tgz
-  sha256: 6f0fa7ba5cca631cabfd50f858a40751578b4692fc2aed15a92378e566cf9486
+  sha256: e4c1864c9f8c5cbcc19ecad2c1fdd252eb21295bd1cce4603bcbf0c8b1f4eb55
 
 build:
   noarch: generic
